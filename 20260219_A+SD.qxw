@@ -1054,7 +1054,8 @@
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
+   <Color Index="0">4294902015</Color>
+   <Color Index="1">4278255360</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>0</FixtureGroup>
    <Property Name="color1Index" Value="Pink"/>
