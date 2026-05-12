@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="InputOutputManager">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FunctionManager">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>4.14.3</Version>
-  <Author>Snippet Upper Laser</Author>
+  <Author>Nik</Author>
  </Creator>
  <Engine>
   <InputOutputMap>
    <BeatGenerator BeatType="Disabled" BPM="0"/>
    <Universe Name="Asteras (U1)" ID="0">
     <Input Plugin="MIDI" UID="IAC-Treiber" Line="0"/>
-    <Output Plugin="DMX USB" UID="DMX USB PRO - DMX Output 1 - (S/N: 2371259)" Line="0">
+    <Output Plugin="DMX USB" UID="DMX USB PRO - DMX-Ausgang 1 - (S/N: 2371259)" Line="0">
      <PluginParameters UniverseChannels="128"/>
     </Output>
    </Universe>
@@ -1044,6 +1044,7 @@
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
    <Color Index="0">4294901760</Color>
+   <Color Index="1">4278255360</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>0</FixtureGroup>
    <Property Name="color1Index" Value="Red"/>
@@ -1106,7 +1107,7 @@
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Random Fill Column</Algorithm>
-   <Color Index="0">4283055615</Color>
+   <Color Index="0">4283100671</Color>
    <Color Index="1">4294203391</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>0</FixtureGroup>
